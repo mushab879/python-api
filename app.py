@@ -6,7 +6,7 @@ app = Flask(__name__)
 # route (endpoint)
 @app.route("/hello", methods=["GET"])
 def hello():
-    return jsonify({"message": "Hello, this is my first API!"})
-
+    return jsonify({"message": "Hello, this is my first API!"}) 
+    
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000)
